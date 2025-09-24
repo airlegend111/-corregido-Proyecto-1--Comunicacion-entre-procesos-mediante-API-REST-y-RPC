@@ -1,0 +1,73 @@
+{
+  "peers": [
+    [
+      "peer1",
+      {
+        "peerId": "peer1",
+        "ip": "localhost",
+        "restPort": 3001,
+        "files": [],
+        "status": "online",
+        "registeredAt": "2025-09-23T03:19:13.088Z",
+        "lastSeen": "2025-09-23T03:19:13.088Z"
+      }
+    ],
+    [
+      "peer2",
+      {
+        "peerId": "peer2",
+        "ip": "localhost",
+        "restPort": 3002,
+        "files": [],
+        "status": "online",
+        "registeredAt": "2025-09-23T03:19:36.207Z",
+        "lastSeen": "2025-09-23T03:19:36.207Z"
+      }
+    ],
+    [
+      "peer3",
+      {
+        "peerId": "peer3",
+        "ip": "localhost",
+        "restPort": 3003,
+        "files": [],
+        "status": "online",
+        "registeredAt": "2025-09-23T03:21:19.585Z",
+        "lastSeen": "2025-09-23T03:21:19.585Z"
+      }
+    ]
+  ],
+  "fileIndex": [
+    [
+      "sample1.txt",
+      [
+        {
+          "peerId": "peer1",
+          "ip": "0.0.0.0",
+          "restPort": 3001
+        }
+      ]
+    ],
+    [
+      "sample2.txt",
+      [
+        {
+          "peerId": "peer2",
+          "ip": "0.0.0.0",
+          "restPort": 3002
+        }
+      ]
+    ],
+    [
+      "sample3.txt",
+      [
+        {
+          "peerId": "peer3",
+          "ip": "0.0.0.0",
+          "restPort": 3003
+        }
+      ]
+    ]
+  ],
+  "lastUpdated": "2025-09-23T03:21:19.586Z"
+}

@@ -1,0 +1,754 @@
+[2025-09-24T00:24:38.865Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T00:24:38.866Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found"}
+[2025-09-24T00:59:35.123Z] [transfer-service-P1] [ERROR] Error fetching peers from directory server | {"error":"Cannot read properties of undefined (reading 'startsWith')"}
+[2025-09-24T00:59:35.124Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T00:59:35.126Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T01:00:03.630Z] [transfer-service-P1] [ERROR] Error fetching peers from directory server | {"error":"Cannot read properties of undefined (reading 'startsWith')"}
+[2025-09-24T01:00:03.631Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T01:00:03.630Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T01:00:10.043Z] [transfer-service-P1] [ERROR] Error fetching peers from directory server | {"error":"Cannot read properties of undefined (reading 'startsWith')"}
+[2025-09-24T01:00:10.046Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T01:00:10.044Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T01:09:54.122Z] [transfer-service-P1] [ERROR] Error fetching peers from directory server | {"error":"Cannot read properties of undefined (reading 'startsWith')"}
+[2025-09-24T01:09:54.123Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample1.txt","error":"File sample1.txt not found in any peer"}
+[2025-09-24T01:09:54.122Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample1.txt"}
+[2025-09-24T01:15:22.438Z] [transfer-service-P1] [ERROR] Error fetching peers from directory server | {"error":"Cannot read properties of undefined (reading 'startsWith')"}
+[2025-09-24T01:15:22.439Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample1.txt"}
+[2025-09-24T01:15:22.440Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample1.txt","error":"File sample1.txt not found in any peer"}
+[2025-09-24T01:15:31.253Z] [transfer-service-P1] [ERROR] Error fetching peers from directory server | {"error":"Cannot read properties of undefined (reading 'startsWith')"}
+[2025-09-24T01:15:31.254Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T01:15:31.256Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T02:11:15.154Z] [transfer-service-P1] [ERROR] Error fetching peers from directory server | {"error":"Cannot read properties of undefined (reading 'startsWith')"}
+[2025-09-24T02:11:15.155Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T02:11:15.159Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T02:23:00.698Z] [transfer-service-P1] [ERROR] Error fetching peers from directory server | {"error":"Cannot read properties of undefined (reading 'startsWith')"}
+[2025-09-24T02:23:00.698Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T02:23:00.701Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T02:25:44.179Z] [transfer-service-P1] [ERROR] Error fetching peers from directory server | {"error":"Cannot read properties of undefined (reading 'startsWith')"}
+[2025-09-24T02:25:44.180Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T02:25:44.182Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T02:30:54.872Z] [transfer-service-P1] [ERROR] Error fetching peers from directory server | {"error":"Cannot read properties of undefined (reading 'startsWith')"}
+[2025-09-24T02:30:54.873Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample1.txt"}
+[2025-09-24T02:30:54.875Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample1.txt","error":"File sample1.txt not found in any peer"}
+[2025-09-24T02:37:12.565Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T02:37:12.567Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T02:56:47.326Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T02:56:47.328Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T03:03:14.903Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample1.txt"}
+[2025-09-24T03:03:14.904Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T03:03:14.911Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample1.txt"}
+[2025-09-24T03:03:14.912Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T03:03:14.918Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample1.txt"}
+[2025-09-24T03:03:14.919Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T03:03:14.925Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample1.txt"}
+[2025-09-24T03:03:14.926Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T03:03:14.930Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample1.txt"}
+[2025-09-24T03:03:14.931Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T03:03:14.936Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample1.txt"}
+[2025-09-24T03:03:14.937Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T03:03:14.941Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample1.txt"}
+[2025-09-24T03:03:14.943Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T03:03:14.948Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample1.txt"}
+[2025-09-24T03:03:14.949Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T03:03:14.955Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample1.txt"}
+[2025-09-24T03:03:14.955Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T03:03:14.961Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample1.txt"}
+[2025-09-24T03:03:14.962Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T03:03:14.966Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample1.txt"}
+[2025-09-24T03:03:14.967Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T03:03:14.972Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample1.txt"}
+[2025-09-24T03:03:14.973Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T03:03:14.977Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample1.txt"}
+[2025-09-24T03:03:14.978Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T03:03:14.983Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T03:03:14.982Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample1.txt"}
+[2025-09-24T03:03:14.987Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample1.txt"}
+[2025-09-24T03:03:14.988Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T03:03:14.992Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample1.txt"}
+[2025-09-24T03:03:14.993Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T03:03:14.998Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample1.txt"}
+[2025-09-24T03:03:14.999Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T03:03:15.003Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample1.txt"}
+[2025-09-24T03:03:15.004Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T03:03:15.007Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample1.txt"}
+[2025-09-24T03:03:15.008Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T03:03:15.012Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample1.txt"}
+[2025-09-24T03:03:15.013Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T03:03:15.017Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 429"}
+[2025-09-24T03:03:15.017Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample1.txt","error":"File sample1.txt not found in any peer"}
+[2025-09-24T03:03:15.019Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample1.txt","error":"File sample1.txt not found in any peer"}
+[2025-09-24T03:03:15.019Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T03:03:15.021Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T03:03:15.021Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample1.txt","error":"File sample1.txt not found in any peer"}
+[2025-09-24T03:03:15.023Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T03:03:15.023Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample1.txt","error":"File sample1.txt not found in any peer"}
+[2025-09-24T03:03:15.026Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample1.txt","error":"File sample1.txt not found in any peer"}
+[2025-09-24T03:03:15.026Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T03:03:15.028Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample1.txt","error":"File sample1.txt not found in any peer"}
+[2025-09-24T03:03:15.028Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T03:03:15.030Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T03:03:15.030Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample1.txt","error":"File sample1.txt not found in any peer"}
+[2025-09-24T03:03:15.032Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T03:03:15.032Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample1.txt","error":"File sample1.txt not found in any peer"}
+[2025-09-24T03:03:15.034Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample1.txt","error":"File sample1.txt not found in any peer"}
+[2025-09-24T03:03:15.034Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T03:03:15.036Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T03:03:15.036Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample1.txt","error":"File sample1.txt not found in any peer"}
+[2025-09-24T03:03:15.037Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T03:03:15.038Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample1.txt","error":"File sample1.txt not found in any peer"}
+[2025-09-24T03:03:15.039Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T03:03:15.039Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample1.txt","error":"File sample1.txt not found in any peer"}
+[2025-09-24T03:03:15.041Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T03:03:15.041Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample1.txt","error":"File sample1.txt not found in any peer"}
+[2025-09-24T03:03:15.043Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample1.txt","error":"File sample1.txt not found in any peer"}
+[2025-09-24T03:03:15.043Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T03:03:15.046Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T03:03:15.046Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample1.txt","error":"File sample1.txt not found in any peer"}
+[2025-09-24T03:03:15.047Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T03:03:15.048Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample1.txt","error":"File sample1.txt not found in any peer"}
+[2025-09-24T03:03:15.049Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T03:03:15.050Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample1.txt","error":"File sample1.txt not found in any peer"}
+[2025-09-24T03:03:15.052Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T03:03:15.053Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample1.txt","error":"File sample1.txt not found in any peer"}
+[2025-09-24T03:03:15.055Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T03:03:15.055Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample1.txt","error":"File sample1.txt not found in any peer"}
+[2025-09-24T03:03:15.057Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T03:03:15.057Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample1.txt","error":"File sample1.txt not found in any peer"}
+[2025-09-24T03:04:24.074Z] [transfer-service-P1] [INFO] Starting file upload | {"filename":"test_upload.txt","mimeType":"text/plain","contentSize":23}
+[2025-09-24T03:04:24.074Z] [transfer-service-P1] [ERROR] File upload failed | {"filename":"test_upload.txt","error":"The \"cb\" argument must be of type function. Received undefined"}
+[2025-09-24T03:05:09.321Z] [transfer-service-P1] [INFO] Starting file upload | {"filename":"test_upload.txt","mimeType":"text/plain","contentSize":23}
+[2025-09-24T03:05:09.322Z] [transfer-service-P1] [ERROR] File upload failed | {"filename":"test_upload.txt","error":"The \"cb\" argument must be of type function. Received undefined"}
+[2025-09-24T03:05:40.870Z] [transfer-service-P1] [INFO] Starting file upload | {"filename":"test_upload.txt","mimeType":"text/plain","contentSize":23}
+[2025-09-24T03:05:40.871Z] [transfer-service-P1] [ERROR] File upload failed | {"filename":"test_upload.txt","error":"The \"cb\" argument must be of type function. Received undefined"}
+[2025-09-24T03:09:56.010Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T03:09:56.013Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T03:09:56.031Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T03:09:56.032Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T03:10:45.863Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T03:10:45.863Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T03:10:45.867Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T03:10:45.868Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T03:11:24.728Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample3.txt"}
+[2025-09-24T03:11:24.730Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9005"}
+[2025-09-24T03:11:24.742Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9005","filename":"sample3.txt"}
+[2025-09-24T03:11:24.743Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample3.txt","error":"File sample3.txt not found in any peer"}
+[2025-09-24T03:20:48.808Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T03:20:48.807Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T03:20:48.820Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T03:20:48.821Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T03:36:07.968Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T03:36:07.970Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T03:36:07.994Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T03:36:07.996Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T03:47:28.453Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample3.txt"}
+[2025-09-24T03:47:28.455Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9005"}
+[2025-09-24T03:47:28.473Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9005","filename":"sample3.txt"}
+[2025-09-24T03:47:28.474Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample3.txt","error":"File sample3.txt not found in any peer"}
+[2025-09-24T12:01:39.163Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.165Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.177Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.180Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.195Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.193Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.206Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.208Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.218Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.220Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.232Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.230Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.244Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.246Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.256Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.258Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.268Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.270Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.280Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.282Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.292Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.294Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.303Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.305Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.315Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.317Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.327Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.329Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.338Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.340Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.350Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.352Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.363Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.365Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.375Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.378Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.389Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.391Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.403Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.404Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.415Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.417Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.429Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.431Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.442Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.445Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.456Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.458Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.471Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.473Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.485Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.487Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.498Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.500Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.513Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.515Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.525Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.527Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.538Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.540Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.553Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.555Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.566Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.568Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.579Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.581Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.593Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.595Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.606Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.608Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.619Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.621Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.631Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.633Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.647Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.649Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.661Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.663Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.673Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.675Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.685Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.687Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.697Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.699Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.713Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.711Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.724Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.726Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.738Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.740Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.750Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.752Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.763Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.764Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.776Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.778Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.788Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.790Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.802Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.804Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.815Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.816Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.826Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.828Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.838Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.840Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.851Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.853Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.862Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.864Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.875Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.876Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.888Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.887Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.898Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.900Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.910Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.912Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.922Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.924Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.935Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.937Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.947Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.949Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.960Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.962Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.973Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.974Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:39.985Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:39.987Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.005Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.003Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.014Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.016Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.025Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.026Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.037Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.039Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.048Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.050Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.060Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.062Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.072Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.073Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.083Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.085Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.095Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.096Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.107Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.108Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.118Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.120Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.131Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.129Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.142Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.144Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.154Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.156Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.167Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.169Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.180Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.182Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.194Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.195Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.206Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.208Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.218Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.221Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.232Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.234Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.246Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.249Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.262Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.264Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.277Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.280Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.292Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.295Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.311Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.313Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.325Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.328Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.340Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.342Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.352Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.355Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.367Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.369Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.382Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.384Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.399Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.401Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.412Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.414Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.426Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.427Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.438Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.439Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.451Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:01:40.453Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:01:40.469Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 429"}
+[2025-09-24T12:01:40.470Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.486Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.487Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.492Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.493Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.504Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.505Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.509Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.509Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.519Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.519Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.524Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.525Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.535Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.536Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.540Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.540Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.549Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.550Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.555Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.556Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.564Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.565Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.569Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.570Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.579Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.580Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.584Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.585Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.595Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.595Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.599Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.599Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.609Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.610Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.614Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.614Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.622Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.623Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.626Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.627Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.634Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.635Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.639Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.639Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.649Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.650Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.654Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.655Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.663Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.664Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.668Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.668Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.678Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.678Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.682Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.682Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.690Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.691Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.695Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.695Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.703Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.704Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.708Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.707Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.716Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.717Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.722Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.721Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.729Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.730Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.734Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.734Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.742Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.742Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.749Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.749Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.756Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.757Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.760Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.761Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.769Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.770Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.774Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.774Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.782Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.782Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.787Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.787Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.795Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.796Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.800Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.799Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.808Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.808Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.814Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.814Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.823Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.823Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.828Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.828Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.836Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.836Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.839Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.840Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.846Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.847Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.852Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.852Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.862Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.864Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.870Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.869Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.881Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.882Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.887Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.888Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.898Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.899Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.905Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.905Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.916Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.917Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.922Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.923Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.933Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.934Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.940Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.941Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.952Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.953Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.959Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.960Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.972Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.973Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.978Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.979Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:40.990Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:40.991Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:40.997Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:40.997Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.009Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.011Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.016Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.018Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.030Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.031Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.037Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.037Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.048Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.049Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.054Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.055Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.068Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.069Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.074Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.075Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.085Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.086Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.090Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.091Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.103Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.104Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.113Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.114Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.123Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.124Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.129Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.129Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.140Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.141Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.147Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.146Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.157Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.158Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.162Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.163Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.172Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.173Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.178Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.178Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.187Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.188Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.193Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.192Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.201Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.202Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.206Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.206Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.215Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.215Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.219Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.220Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.228Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.229Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.234Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.234Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.243Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.244Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.249Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.249Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.259Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.260Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.265Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.266Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.278Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.280Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.286Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.286Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.297Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.298Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.304Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.305Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.316Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.317Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.322Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.322Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.333Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.334Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.340Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.339Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.352Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.353Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.358Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.359Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.370Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.371Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.377Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.378Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.390Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.391Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.397Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.397Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.407Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.408Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.413Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.414Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.424Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.425Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.430Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.431Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.441Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.442Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.448Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.447Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.460Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.462Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.467Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.468Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.478Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.479Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.484Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.485Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.495Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.496Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.500Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.501Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.511Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.512Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.517Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.517Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.526Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.527Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.533Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.534Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.544Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.545Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.550Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.550Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.560Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.560Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.566Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.565Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.575Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.576Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.580Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.581Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.591Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.592Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.598Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.599Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.607Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.608Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.612Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.613Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.621Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.622Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.626Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.625Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.634Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.635Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.640Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.639Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.649Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.650Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.655Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.655Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.665Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.666Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.671Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.671Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.681Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.682Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.686Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.688Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.698Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.699Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.705Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.705Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.718Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.719Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.724Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.724Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.735Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.736Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.741Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.742Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.754Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.755Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.760Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.759Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.770Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.771Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.776Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.777Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.788Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.790Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.795Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.796Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.812Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.813Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.819Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.820Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.836Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.837Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.841Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.842Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.854Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.855Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.860Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.861Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.871Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.872Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.877Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.876Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.886Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.887Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.892Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.892Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.902Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.903Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.908Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.907Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.918Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.919Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.924Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.925Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.935Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.936Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.940Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.941Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.950Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.950Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.956Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.955Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.966Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.968Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.973Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.973Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:41.983Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:41.984Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:41.989Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:41.990Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:42.002Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:42.004Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:42.010Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:42.011Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:42.022Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:42.023Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:42.029Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:42.030Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:42.041Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:42.042Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:42.048Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:42.049Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:42.061Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:42.062Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:42.068Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:42.068Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:42.079Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:42.081Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:42.085Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:42.086Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:42.096Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:42.097Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:01:42.102Z] [transfer-service-P1] [ERROR] Remote peer does not have file | {"peer":"http://localhost:9001","error":"Request failed with status code 404"}
+[2025-09-24T12:01:42.103Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:01:42.113Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T12:01:42.114Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:07:46.661Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T12:07:46.664Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9003"}
+[2025-09-24T12:07:46.691Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T12:07:46.690Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9003","filename":"sample2.txt"}
+[2025-09-24T21:17:59.704Z] [transfer-service-P1] [INFO] Starting file download | {"filename":"sample3.txt"}
+[2025-09-24T21:17:59.706Z] [transfer-service-P1] [INFO] Trying remote peer for file | {"peer":"http://localhost:9005"}
+[2025-09-24T21:17:59.721Z] [transfer-service-P1] [ERROR] File download failed | {"filename":"sample3.txt","error":"File sample3.txt not found in any peer"}
+[2025-09-24T21:17:59.720Z] [transfer-service-P1] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9005","filename":"sample3.txt"}

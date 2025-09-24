@@ -1,0 +1,1365 @@
+[2025-09-24T03:35:49.550Z] [bootstrap-P3] [INFO] Bootstrap service initialized | {"peerId":"P3","restPort":9005,"directoryServer":"http://localhost:9000"}
+[2025-09-24T03:35:51.736Z] [bootstrap-P3] [INFO] Attempting to connect to P2P network
+[2025-09-24T03:35:51.737Z] [bootstrap-P3] [DEBUG] Making GET request to http://localhost:9000/health | {"data":null,"headers":{}}
+[2025-09-24T03:35:51.753Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"status":"ok","message":"Directory server is healthy","timestamp":"2025-09-24T03:35:51.749Z"}}
+[2025-09-24T03:35:51.754Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T03:35:51.754Z] [bootstrap-P3] [INFO] Registering with directory server | {"peerId":"P3","fileCount":1}
+[2025-09-24T03:35:51.755Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T03:35:51.760Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T03:35:51.760Z] [bootstrap-P3] [INFO] Successfully connected to P2P network | {"peerId":"P3","directoryServer":"http://localhost:9000"}
+[2025-09-24T03:35:51.760Z] [bootstrap-P3] [INFO] Starting periodic registration updates | {"interval":30000}
+[2025-09-24T03:35:51.760Z] [bootstrap-P3] [INFO] Successfully registered with directory server
+[2025-09-24T03:36:21.773Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T03:36:21.773Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T03:36:21.773Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T03:36:21.790Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T03:36:21.790Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T03:36:51.784Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T03:36:51.784Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T03:36:51.784Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T03:36:51.797Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T03:36:51.798Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T03:37:21.796Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T03:37:21.797Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T03:37:21.797Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T03:37:21.807Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T03:37:21.807Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T03:37:51.804Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T03:37:51.805Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T03:37:51.805Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T03:37:51.817Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T03:37:51.817Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T03:38:21.821Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T03:38:21.823Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T03:38:21.825Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T03:38:21.845Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T03:38:21.846Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T03:38:51.807Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T03:38:51.808Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T03:38:51.808Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T03:38:51.814Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T03:38:51.815Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T03:39:21.820Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T03:39:21.821Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T03:39:21.821Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T03:39:21.852Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T03:39:21.852Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T03:39:51.829Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T03:39:51.829Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T03:39:51.830Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T03:39:51.865Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T03:39:51.865Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T03:40:21.840Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T03:40:21.840Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T03:40:21.841Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T03:40:21.862Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T03:40:21.862Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T03:40:51.843Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T03:40:51.844Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T03:40:51.844Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T03:40:51.869Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T03:40:51.869Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T03:41:21.846Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T03:41:21.846Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T03:41:21.846Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T03:41:21.855Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T03:41:21.855Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T03:41:51.862Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T03:41:51.862Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T03:41:51.862Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T03:41:51.874Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T03:41:51.874Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T03:42:21.863Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T03:42:21.863Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T03:42:21.864Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T03:42:21.881Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T03:42:21.881Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T03:42:51.876Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T03:42:51.876Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T03:42:51.877Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T03:42:51.885Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T03:42:51.885Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T03:43:21.879Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T03:43:21.879Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T03:43:21.879Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T03:43:21.889Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T03:43:21.888Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T03:43:51.880Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T03:43:51.880Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T03:43:51.880Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T03:43:51.888Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T03:43:51.888Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T03:46:24.051Z] [bootstrap-P3] [INFO] Bootstrap service initialized | {"peerId":"P3","restPort":9005,"directoryServer":"http://localhost:9000"}
+[2025-09-24T03:46:26.232Z] [bootstrap-P3] [INFO] Attempting to connect to P2P network
+[2025-09-24T03:46:26.234Z] [bootstrap-P3] [DEBUG] Making GET request to http://localhost:9000/health | {"data":null,"headers":{}}
+[2025-09-24T03:46:26.257Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"status":"ok","message":"Directory server is healthy","timestamp":"2025-09-24T03:46:26.252Z"}}
+[2025-09-24T03:46:26.258Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T03:46:26.260Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T03:46:26.259Z] [bootstrap-P3] [INFO] Registering with directory server | {"peerId":"P3","fileCount":1}
+[2025-09-24T03:46:26.265Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T03:46:26.265Z] [bootstrap-P3] [INFO] Successfully registered with directory server
+[2025-09-24T03:46:26.265Z] [bootstrap-P3] [INFO] Successfully connected to P2P network | {"peerId":"P3","directoryServer":"http://localhost:9000"}
+[2025-09-24T03:46:26.266Z] [bootstrap-P3] [INFO] Starting periodic registration updates | {"interval":30000}
+[2025-09-24T03:46:56.302Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T03:46:56.303Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T03:46:56.304Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T03:46:56.344Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T03:46:56.345Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T03:47:26.298Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T03:47:26.299Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T03:47:26.300Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T03:47:26.327Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T03:47:26.327Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T03:47:56.305Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T03:47:56.305Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T03:47:56.306Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T03:47:56.313Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T03:47:56.313Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T03:48:26.320Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T03:48:26.321Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T03:48:26.321Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T03:48:26.331Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T03:48:26.332Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T03:48:56.323Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T03:48:56.323Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T03:48:56.324Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T03:48:56.330Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T03:48:56.331Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T11:59:44.905Z] [bootstrap-P3] [INFO] Bootstrap service initialized | {"peerId":"P3","restPort":9005,"directoryServer":"http://localhost:9000"}
+[2025-09-24T11:59:47.246Z] [bootstrap-P3] [INFO] Attempting to connect to P2P network
+[2025-09-24T11:59:47.246Z] [bootstrap-P3] [DEBUG] Making GET request to http://localhost:9000/health | {"data":null,"headers":{}}
+[2025-09-24T11:59:47.269Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"status":"ok","message":"Directory server is healthy","timestamp":"2025-09-24T11:59:47.264Z"}}
+[2025-09-24T11:59:47.272Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T11:59:47.271Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T11:59:47.271Z] [bootstrap-P3] [INFO] Registering with directory server | {"peerId":"P3","fileCount":1}
+[2025-09-24T11:59:47.280Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T11:59:47.281Z] [bootstrap-P3] [INFO] Successfully registered with directory server
+[2025-09-24T11:59:47.281Z] [bootstrap-P3] [INFO] Successfully connected to P2P network | {"peerId":"P3","directoryServer":"http://localhost:9000"}
+[2025-09-24T11:59:47.282Z] [bootstrap-P3] [INFO] Starting periodic registration updates | {"interval":30000}
+[2025-09-24T12:00:17.304Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:00:17.305Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:00:17.306Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:00:17.329Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:00:17.329Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:00:47.322Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:00:47.322Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:00:47.323Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:00:47.348Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:00:47.349Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:01:17.326Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:01:17.327Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:01:17.327Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:01:17.351Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:01:17.352Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:01:47.381Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:01:47.382Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:01:47.382Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:01:47.402Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:01:47.403Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:02:17.356Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:02:17.357Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:02:17.357Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:02:17.378Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:02:17.379Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:02:47.375Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:02:47.377Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:02:47.378Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:02:47.434Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:02:47.435Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:03:17.386Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:03:17.386Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:03:17.387Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:03:17.415Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:03:17.418Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:03:47.386Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:03:47.387Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:03:47.388Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:03:47.418Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:03:47.419Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:04:17.394Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:04:17.394Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:04:17.395Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:04:17.461Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:04:17.465Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:04:47.404Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:04:47.404Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:04:47.404Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:04:47.420Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:04:47.420Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:05:17.407Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:05:17.407Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:05:17.408Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:05:17.424Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:05:17.425Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:05:47.408Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:05:47.409Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:05:47.409Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:05:47.423Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:05:47.423Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:06:17.413Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:06:17.413Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:06:17.414Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:06:17.441Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:06:17.442Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:06:39.983Z] [bootstrap-P3] [INFO] Shutting down bootstrap service...
+[2025-09-24T12:06:39.986Z] [bootstrap-P3] [INFO] Periodic registration updates stopped
+[2025-09-24T12:06:39.989Z] [bootstrap-P3] [INFO] Unregistering from directory server | {"peerId":"P3"}
+[2025-09-24T12:06:39.991Z] [bootstrap-P3] [DEBUG] Making DELETE request to http://localhost:9000/unregister/P3 | {"data":null,"headers":{}}
+[2025-09-24T12:07:00.217Z] [bootstrap-P3] [INFO] Bootstrap service initialized | {"peerId":"P3","restPort":9005,"directoryServer":"http://localhost:9000"}
+[2025-09-24T12:07:02.550Z] [bootstrap-P3] [INFO] Attempting to connect to P2P network
+[2025-09-24T12:07:02.554Z] [bootstrap-P3] [DEBUG] Making GET request to http://localhost:9000/health | {"data":null,"headers":{}}
+[2025-09-24T12:07:02.596Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"status":"ok","message":"Directory server is healthy","timestamp":"2025-09-24T12:07:02.587Z"}}
+[2025-09-24T12:07:02.598Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:07:02.599Z] [bootstrap-P3] [INFO] Registering with directory server | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:07:02.600Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:07:02.608Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:07:02.610Z] [bootstrap-P3] [INFO] Starting periodic registration updates | {"interval":30000}
+[2025-09-24T12:07:02.609Z] [bootstrap-P3] [INFO] Successfully connected to P2P network | {"peerId":"P3","directoryServer":"http://localhost:9000"}
+[2025-09-24T12:07:02.609Z] [bootstrap-P3] [INFO] Successfully registered with directory server
+[2025-09-24T12:07:32.634Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:07:32.635Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:07:32.636Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:07:32.680Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:07:32.680Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:08:02.737Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:08:02.739Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:08:02.740Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:08:02.769Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:08:02.769Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:08:32.727Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:08:32.727Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:08:32.728Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:08:32.748Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:08:32.749Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:09:02.771Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:09:02.771Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:09:02.771Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:09:02.785Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:09:02.785Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:09:32.760Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:09:32.760Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:09:32.761Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:09:32.776Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:09:32.777Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:10:02.765Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:10:02.766Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:10:02.767Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:10:02.794Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:10:02.796Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:10:32.775Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:10:32.776Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:10:32.775Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:10:32.793Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:10:32.793Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:11:02.783Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:11:02.784Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:11:02.784Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:11:02.798Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:11:02.799Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:11:32.792Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:11:32.793Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:11:32.793Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:11:32.810Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:11:32.810Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:12:02.794Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:12:02.795Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:12:02.795Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:12:02.812Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:12:02.812Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:12:32.795Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:12:32.795Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:12:32.796Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:12:32.808Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:12:32.808Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:13:02.803Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:13:02.804Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:13:02.804Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:13:02.823Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:13:02.824Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:13:32.810Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:13:32.811Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:13:32.811Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:13:32.836Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:13:32.836Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:14:02.814Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:14:02.815Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:14:02.815Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:14:02.828Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:14:02.828Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:14:32.823Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:14:32.823Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:14:32.824Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:14:32.853Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:14:32.854Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:15:02.831Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:15:02.832Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:15:02.832Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:15:02.850Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:15:02.850Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:15:32.846Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:15:32.847Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:15:32.848Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:15:32.870Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:15:32.871Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:16:02.852Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:16:02.852Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:16:02.851Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:16:02.874Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:16:02.875Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:38:59.415Z] [bootstrap-P3] [INFO] Bootstrap service initialized | {"peerId":"P3","restPort":9005,"directoryServer":"http://localhost:9000"}
+[2025-09-24T12:39:01.570Z] [bootstrap-P3] [INFO] Attempting to connect to P2P network
+[2025-09-24T12:39:01.571Z] [bootstrap-P3] [DEBUG] Making GET request to http://localhost:9000/health | {"data":null,"headers":{}}
+[2025-09-24T12:39:01.590Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"status":"ok","message":"Directory server is healthy","timestamp":"2025-09-24T12:39:01.586Z"}}
+[2025-09-24T12:39:01.591Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:39:01.591Z] [bootstrap-P3] [INFO] Registering with directory server | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:39:01.591Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:39:01.595Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:39:01.595Z] [bootstrap-P3] [INFO] Successfully connected to P2P network | {"peerId":"P3","directoryServer":"http://localhost:9000"}
+[2025-09-24T12:39:01.595Z] [bootstrap-P3] [INFO] Starting periodic registration updates | {"interval":30000}
+[2025-09-24T12:39:01.595Z] [bootstrap-P3] [INFO] Successfully registered with directory server
+[2025-09-24T12:39:31.618Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:39:31.619Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:39:31.619Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:39:31.651Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:39:31.651Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:40:01.623Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:40:01.624Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:40:01.625Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:40:01.653Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:40:01.654Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:40:31.628Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:40:31.628Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:40:31.629Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:40:31.655Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:40:31.656Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:41:01.636Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:41:01.637Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:41:01.637Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:41:01.651Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:41:01.651Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:41:31.649Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:41:31.649Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:41:31.649Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:41:31.660Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:41:31.660Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:42:01.653Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:42:01.653Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:42:01.653Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:42:01.659Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:42:01.659Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:42:31.662Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:42:31.663Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:42:31.663Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:42:31.679Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:42:31.680Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:43:01.668Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:43:01.668Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:43:01.668Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:43:01.694Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:43:01.695Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:43:31.670Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:43:31.670Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:43:31.670Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:43:31.686Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:43:31.686Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:44:01.672Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:44:01.673Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:44:01.673Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:44:01.683Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:44:01.683Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:44:31.672Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:44:31.672Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:44:31.672Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:44:31.680Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:44:31.680Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:45:01.687Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:45:01.687Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:45:01.687Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:45:01.694Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:45:01.694Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:45:31.702Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:45:31.703Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:45:31.704Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:45:31.715Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:45:31.716Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:46:01.711Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:46:01.711Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:46:01.712Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:46:01.724Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:46:01.725Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:46:31.711Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:46:31.711Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:46:31.711Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:46:31.718Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:46:31.719Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:52:53.512Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:52:53.517Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:52:53.519Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:52:53.562Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:52:53.563Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T12:53:23.463Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T12:53:23.463Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T12:53:23.464Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T12:53:23.484Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T12:53:23.485Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:04:15.251Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:04:15.253Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:04:15.254Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:04:15.298Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:04:15.299Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:04:44.995Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:04:44.996Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:04:44.996Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:04:45.012Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:04:45.013Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:05:14.999Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:05:15.000Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:05:15.001Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:05:15.045Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:05:15.045Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:05:45.011Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:05:45.011Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:05:45.012Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:05:45.037Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:05:45.038Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:06:15.011Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:06:15.011Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:06:15.012Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:06:15.029Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:06:15.031Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:06:45.017Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:06:45.018Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:06:45.021Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:06:45.068Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:06:45.068Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:07:15.034Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:07:15.036Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:07:15.038Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:07:15.077Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:07:15.080Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:07:45.057Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample1.txt","sample3.txt"]}
+[2025-09-24T13:07:45.060Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T13:07:45.068Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample1.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:07:45.111Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:07:45.113Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:08:15.049Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample1.txt","sample3.txt"]}
+[2025-09-24T13:08:15.049Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T13:08:15.050Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample1.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:08:15.086Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:08:15.087Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:08:45.046Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample1.txt","sample3.txt"]}
+[2025-09-24T13:08:45.046Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T13:08:45.046Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample1.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:08:45.059Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:08:45.059Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:09:15.066Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample1.txt","sample3.txt"]}
+[2025-09-24T13:09:15.070Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T13:09:15.071Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample1.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:09:15.103Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:09:15.104Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:09:45.082Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample1.txt","sample3.txt"]}
+[2025-09-24T13:09:45.083Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T13:09:45.084Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample1.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:09:45.118Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:09:45.118Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:10:15.079Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample1.txt","sample3.txt"]}
+[2025-09-24T13:10:15.080Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T13:10:15.081Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample1.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:10:15.115Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:10:15.117Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:10:45.084Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:10:45.084Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:10:45.084Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:10:45.117Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:10:45.118Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:11:15.103Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:11:15.105Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:11:15.107Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:11:15.151Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:11:15.152Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:11:45.117Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:11:45.118Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:11:45.118Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:11:45.140Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:11:45.142Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:12:15.134Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:12:15.137Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:12:15.141Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:12:15.181Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:12:15.182Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:12:45.133Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:12:45.134Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:12:45.134Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:12:45.175Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:12:45.178Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:13:15.141Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:13:15.142Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:13:15.142Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:13:15.180Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:13:15.182Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:13:45.162Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:13:45.165Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:13:45.169Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:13:45.219Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:13:45.219Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:14:15.192Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:14:15.195Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:14:15.193Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:14:15.239Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:14:15.240Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:14:45.177Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:14:45.178Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:14:45.178Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:14:45.201Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:14:45.201Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:15:15.195Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:15:15.200Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:15:15.202Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:15:15.232Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:15:15.234Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:15:45.199Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:15:45.201Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:15:45.202Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:15:45.244Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:15:45.247Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:16:15.216Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:16:15.218Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:16:15.217Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:16:15.235Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:16:15.235Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:16:45.217Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:16:45.218Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:16:45.219Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:16:45.249Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:16:45.250Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:17:15.248Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:17:15.250Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:17:15.253Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:17:15.439Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:17:15.441Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:17:45.252Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:17:45.253Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:17:45.256Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:17:45.310Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:17:45.311Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:18:15.260Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:18:15.262Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:18:15.264Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:18:15.331Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:18:15.334Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:18:45.263Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:18:45.263Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:18:45.264Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:18:45.294Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:18:45.294Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:19:15.282Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:19:15.283Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:19:15.284Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:19:15.339Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:19:15.341Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:19:45.287Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:19:45.289Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:19:45.288Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:19:45.321Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:19:45.322Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:20:15.285Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:20:15.286Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:20:15.286Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:20:15.324Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:20:15.325Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:20:45.292Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:20:45.293Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:20:45.293Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:20:45.312Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:20:45.312Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:21:15.305Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:21:15.306Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:21:15.306Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:21:15.328Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:21:15.328Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:21:45.316Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:21:45.317Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:21:45.316Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:21:45.357Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:21:45.357Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:22:15.312Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:22:15.313Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:22:15.314Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:22:15.330Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:22:15.331Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:22:45.330Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:22:45.331Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:22:45.332Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:22:45.373Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:22:45.374Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:23:15.347Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:23:15.351Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:23:15.350Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:23:15.372Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:23:15.373Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:23:45.356Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:23:45.358Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:23:45.357Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:23:45.386Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:23:45.387Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:24:15.364Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:24:15.364Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:24:15.364Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:24:15.380Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:24:15.381Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:24:45.366Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:24:45.367Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:24:45.367Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:24:45.385Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:24:45.386Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:25:15.376Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:25:15.377Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:25:15.377Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:25:15.424Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:25:15.425Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:25:45.375Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:25:45.376Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:25:45.377Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:25:45.403Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:25:45.403Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:26:15.369Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:26:15.369Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:26:15.369Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:26:15.391Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:26:15.392Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:26:45.395Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:26:45.396Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:26:45.399Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:26:45.437Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:26:45.438Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:27:15.401Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:27:15.401Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:27:15.402Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:27:15.432Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:27:15.433Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:27:45.412Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:27:45.412Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:27:45.413Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:27:45.431Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:27:45.433Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:28:15.421Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:28:15.422Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:28:15.422Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:28:15.451Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:28:15.452Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:28:45.424Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:28:45.424Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:28:45.424Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:28:45.463Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:28:45.465Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:29:15.436Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:29:15.437Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:29:15.437Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:29:15.450Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:29:15.451Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:29:45.446Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:29:45.447Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:29:45.447Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:29:45.491Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:29:45.493Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:30:15.447Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:30:15.448Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:30:15.449Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:30:15.467Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:30:15.468Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:30:45.451Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:30:45.451Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:30:45.451Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:30:45.468Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:30:45.468Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:31:15.465Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:31:15.467Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:31:15.467Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:31:15.487Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:31:15.488Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:31:45.477Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:31:45.478Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:31:45.480Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:31:45.504Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:31:45.505Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:32:15.493Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:32:15.497Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:32:15.495Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:32:15.540Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:32:15.541Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:32:45.488Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:32:45.489Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:32:45.490Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:32:45.502Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:32:45.502Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:33:15.493Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:33:15.494Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:33:15.494Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:33:15.522Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:33:15.522Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:33:45.508Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:33:45.511Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:33:45.512Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:33:45.540Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:33:45.541Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:34:15.510Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:34:15.510Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:34:15.511Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:34:15.548Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:34:15.550Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:34:45.525Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:34:45.526Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:34:45.528Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:34:45.564Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:34:45.563Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:35:15.534Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:35:15.535Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:35:15.536Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:35:15.578Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:35:15.579Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:35:45.547Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:35:45.548Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:35:45.549Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:35:45.581Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:35:45.582Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:36:15.543Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:36:15.543Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:36:15.543Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:36:15.550Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:36:15.551Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:36:45.548Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:36:45.548Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:36:45.549Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:36:45.568Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:36:45.568Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:37:15.553Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:37:15.553Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:37:15.554Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:37:15.560Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:37:15.560Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:37:45.565Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:37:45.566Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:37:45.566Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:37:45.591Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:37:45.591Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:38:15.563Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:38:15.564Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:38:15.565Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:38:15.578Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:38:15.579Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:38:45.571Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:38:45.572Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:38:45.572Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:38:45.587Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:38:45.587Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:39:15.585Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:39:15.585Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:39:15.586Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:39:15.602Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:39:15.603Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:39:45.600Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:39:45.600Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:39:45.601Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:39:45.610Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:39:45.610Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:40:15.605Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:40:15.605Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:40:15.606Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:40:15.614Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:40:15.614Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:40:45.608Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:40:45.609Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:40:45.609Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:40:45.624Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:40:45.624Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:41:15.617Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:41:15.618Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:41:15.618Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:41:15.641Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:41:15.641Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:41:45.620Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:41:45.620Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:41:45.621Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:41:45.629Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:41:45.629Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:42:15.624Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:42:15.625Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:42:15.625Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:42:15.650Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:42:15.650Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:42:45.633Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:42:45.634Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:42:45.634Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:42:45.650Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:42:45.650Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:43:15.644Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:43:15.645Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:43:15.645Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:43:15.666Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:43:15.666Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:43:45.646Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:43:45.646Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:43:45.647Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:43:45.669Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:43:45.669Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:44:15.652Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:44:15.653Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:44:15.653Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:44:15.661Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:44:15.661Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:44:45.661Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:44:45.662Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:44:45.662Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:44:45.685Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:44:45.686Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:45:15.668Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:45:15.668Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:45:15.669Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:45:15.695Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:45:15.695Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:45:45.678Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:45:45.678Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:45:45.679Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:45:45.702Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:45:45.702Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:46:15.692Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:46:15.693Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:46:15.694Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:46:15.714Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:46:15.714Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:46:45.691Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:46:45.692Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:46:45.691Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:46:45.701Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:46:45.701Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:47:15.704Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:47:15.704Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:47:15.704Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:47:15.725Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:47:15.724Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:47:45.717Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:47:45.717Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:47:45.718Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:47:45.737Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:47:45.737Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:48:15.720Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:48:15.720Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:48:15.720Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:48:15.747Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:48:15.747Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:48:45.726Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:48:45.727Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:48:45.727Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:48:45.752Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:48:45.752Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:49:15.736Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:49:15.737Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:49:15.737Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:49:15.745Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:49:15.745Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:49:45.754Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:49:45.755Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:49:45.755Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:49:45.774Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:49:45.775Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:50:15.759Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:50:15.760Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:50:15.760Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:50:15.784Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:50:15.783Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:50:45.773Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:50:45.773Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:50:45.774Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:50:45.791Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:50:45.792Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:51:15.771Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:51:15.771Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:51:15.772Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:51:15.785Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:51:15.785Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:51:45.783Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:51:45.783Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:51:45.783Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:51:45.804Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:51:45.805Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:52:15.787Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:52:15.787Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:52:15.788Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:52:15.798Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:52:15.799Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:52:45.803Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:52:45.803Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:52:45.804Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:52:45.816Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:52:45.816Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:53:15.808Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:53:15.808Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:53:15.808Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:53:15.818Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:53:15.818Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:53:45.810Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:53:45.810Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:53:45.811Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:53:45.826Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:53:45.826Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:54:15.813Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:54:15.813Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:54:15.813Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:54:15.823Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:54:15.823Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:54:45.826Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:54:45.826Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:54:45.827Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:54:45.840Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:54:45.841Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:55:15.829Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:55:15.829Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:55:15.830Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:55:15.844Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:55:15.844Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:55:45.847Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:55:45.847Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:55:45.847Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:55:45.856Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:55:45.856Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:56:15.856Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:56:15.856Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:56:15.857Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:56:15.876Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:56:15.877Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:56:45.864Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:56:45.864Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:56:45.865Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:56:45.880Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:56:45.881Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:57:15.871Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:57:15.871Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:57:15.871Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:57:15.880Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:57:15.880Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:57:45.882Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:57:45.882Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:57:45.882Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:57:45.901Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:57:45.901Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:58:15.888Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:58:15.888Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:58:15.889Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:58:15.908Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:58:15.908Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:58:45.890Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:58:45.890Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:58:45.890Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:58:45.904Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:58:45.904Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:59:15.893Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:59:15.893Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:59:15.894Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:59:15.901Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:59:15.901Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T13:59:45.896Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T13:59:45.896Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T13:59:45.896Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T13:59:45.910Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T13:59:45.910Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:00:15.901Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:00:15.900Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:00:15.901Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:00:15.917Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:00:15.917Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:00:45.903Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:00:45.903Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:00:45.903Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:00:45.917Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:00:45.917Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:01:15.910Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:01:15.910Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:01:15.910Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:01:15.922Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:01:15.922Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:01:45.918Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:01:45.918Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:01:45.919Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:01:45.929Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:01:45.929Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:02:15.930Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:02:15.930Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:02:15.930Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:02:15.938Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:02:15.938Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:02:45.934Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:02:45.934Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:02:45.934Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:02:45.961Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:02:45.961Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:03:15.951Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:03:15.951Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:03:15.951Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:03:15.963Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:03:15.963Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:03:45.964Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:03:45.964Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:03:45.965Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:03:45.973Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:03:45.973Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:04:15.967Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:04:15.968Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:04:15.968Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:04:15.979Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:04:15.979Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:04:45.975Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:04:45.975Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:04:45.976Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:04:45.986Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:04:45.986Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:05:15.976Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:05:15.976Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:05:15.976Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:05:15.987Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:05:15.987Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:05:45.991Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:05:45.991Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:05:45.991Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:05:46.003Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:05:46.003Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:06:15.997Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:06:15.997Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:06:15.997Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:06:16.009Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:06:16.009Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:06:46.009Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:06:46.009Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:06:46.009Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:06:46.020Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:06:46.020Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:07:16.016Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:07:16.016Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:07:16.016Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:07:16.026Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:07:16.026Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:07:46.018Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:07:46.019Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:07:46.019Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:07:46.029Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:07:46.029Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:08:16.031Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:08:16.031Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:08:16.031Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:08:16.043Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:08:16.043Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:08:46.036Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:08:46.036Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:08:46.037Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:08:46.050Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:08:46.050Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:09:16.045Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:09:16.046Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:09:16.046Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:09:16.059Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:09:16.059Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:09:46.054Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:09:46.054Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:09:46.054Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:09:46.062Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:09:46.062Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:10:16.065Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:10:16.065Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:10:16.065Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:10:16.076Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:10:16.076Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:10:46.076Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:10:46.076Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:10:46.076Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:10:46.090Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:10:46.090Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:11:16.088Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:11:16.088Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:11:16.089Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:11:16.097Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:11:16.097Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:11:46.102Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:11:46.103Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:11:46.103Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:11:46.121Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:11:46.121Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:12:16.104Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:12:16.104Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:12:16.104Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:12:16.116Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:12:16.116Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:12:46.107Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:12:46.107Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:12:46.107Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:12:46.124Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:12:46.124Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:13:16.112Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:13:16.112Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:13:16.113Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:13:16.126Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:13:16.126Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:13:46.114Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:13:46.115Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:13:46.115Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:13:46.127Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:13:46.127Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:14:16.132Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:14:16.133Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:14:16.133Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:14:16.146Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:14:16.146Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:14:46.135Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:14:46.135Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:14:46.136Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:14:46.149Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:14:46.149Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:15:16.149Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:15:16.149Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:15:16.149Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:15:16.155Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:15:16.155Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:15:46.150Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:15:46.150Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:15:46.151Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:15:46.162Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:15:46.162Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:16:16.161Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:16:16.161Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:16:16.162Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:16:16.170Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:16:16.170Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:16:46.173Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:16:46.173Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:16:46.174Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:16:46.185Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:16:46.185Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:17:16.188Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:17:16.189Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:17:16.190Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:17:16.212Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:17:16.213Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:17:46.216Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:17:46.217Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:17:46.220Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:17:46.265Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:17:46.266Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:18:16.235Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":1,"files":["sample3.txt"]}
+[2025-09-24T14:18:16.237Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":1}
+[2025-09-24T14:18:16.241Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:18:16.255Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:18:16.256Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:18:46.226Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T14:18:46.227Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T14:18:46.227Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:18:46.251Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:18:46.252Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:19:16.252Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T14:19:16.253Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T14:19:16.256Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:19:16.316Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:19:16.316Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T14:19:46.243Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T14:19:46.244Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T14:19:46.244Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T14:19:46.261Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T14:19:46.261Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T15:13:19.680Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T15:13:19.694Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T15:13:19.701Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T15:13:19.719Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T15:13:19.723Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T15:13:49.475Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T15:13:49.480Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T15:13:49.477Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T15:13:49.496Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T15:13:49.498Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T15:14:19.475Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T15:14:19.475Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T15:14:19.476Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T15:14:19.483Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T15:14:19.483Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T15:14:49.488Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T15:14:49.490Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T15:14:49.492Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T15:14:49.504Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T15:14:49.505Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T15:15:19.490Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T15:15:19.492Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T15:15:19.492Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T15:15:19.507Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T15:15:19.508Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T15:15:49.499Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T15:15:49.498Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T15:15:49.500Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T15:15:49.514Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T15:15:49.515Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T15:16:19.514Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T15:16:19.515Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T15:16:19.516Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T15:16:19.525Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T15:16:19.525Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T15:16:49.516Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T15:16:49.516Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T15:16:49.516Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T15:16:49.523Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T15:16:49.523Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T15:17:19.520Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T15:17:19.520Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T15:17:19.521Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T15:17:19.529Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T15:17:19.529Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T15:17:49.521Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T15:17:49.521Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T15:17:49.521Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T15:17:49.529Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T15:17:49.529Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T15:18:19.525Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T15:18:19.526Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T15:18:19.526Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T15:18:19.533Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T15:18:19.534Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T15:18:49.529Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T15:18:49.529Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T15:18:49.529Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T15:18:49.535Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T15:18:49.535Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T15:19:19.546Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T15:19:19.546Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T15:19:19.546Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T15:19:19.552Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T15:19:19.552Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T15:19:49.559Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T15:19:49.560Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T15:19:49.560Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T15:19:49.566Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T15:19:49.567Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T15:20:19.573Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T15:20:19.573Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T15:20:19.574Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T15:20:19.581Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T15:20:19.581Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T15:20:49.587Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T15:20:49.587Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T15:20:49.588Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T15:20:49.594Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T15:20:49.594Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T15:21:19.590Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T15:21:19.591Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T15:21:19.591Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T15:21:19.599Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T15:21:19.600Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T15:21:49.596Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T15:21:49.597Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T15:21:49.597Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T15:21:49.603Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T15:21:49.604Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T15:22:19.604Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T15:22:19.606Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T15:22:19.605Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T15:22:19.612Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T15:22:19.613Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T15:22:49.610Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T15:22:49.611Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T15:22:49.612Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T15:22:49.620Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T15:22:49.620Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T15:23:19.618Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T15:23:19.618Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T15:23:19.619Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T15:23:19.628Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T15:23:19.629Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T15:23:49.622Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T15:23:49.622Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T15:23:49.623Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T15:23:49.630Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T15:23:49.630Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T15:24:19.631Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T15:24:19.632Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T15:24:19.632Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T15:24:19.640Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T15:24:19.640Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T15:24:49.638Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T15:24:49.639Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T15:24:49.639Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T15:24:49.648Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T15:24:49.648Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T15:25:19.649Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T15:25:19.649Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T15:25:19.650Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T15:25:19.658Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T15:25:19.658Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T15:25:49.655Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T15:25:49.655Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T15:25:49.656Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T15:25:49.663Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T15:25:49.663Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T15:26:19.671Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T15:26:19.671Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T15:26:19.672Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T15:26:19.679Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T15:26:19.680Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T15:26:49.693Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T15:26:49.694Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T15:26:49.694Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T15:26:49.720Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T15:26:49.721Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T21:16:58.069Z] [bootstrap-P3] [INFO] Bootstrap service initialized | {"peerId":"P3","restPort":9005,"directoryServer":"http://localhost:9000"}
+[2025-09-24T21:17:00.399Z] [bootstrap-P3] [INFO] Attempting to connect to P2P network
+[2025-09-24T21:17:00.400Z] [bootstrap-P3] [DEBUG] Making GET request to http://localhost:9000/health | {"data":null,"headers":{}}
+[2025-09-24T21:17:00.438Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"status":"ok","message":"Directory server is healthy","timestamp":"2025-09-24T21:17:00.427Z"}}
+[2025-09-24T21:17:00.440Z] [bootstrap-P3] [INFO] Registering with directory server | {"peerId":"P3","fileCount":2}
+[2025-09-24T21:17:00.439Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T21:17:00.440Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T21:17:00.449Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T21:17:00.449Z] [bootstrap-P3] [INFO] Successfully registered with directory server
+[2025-09-24T21:17:00.450Z] [bootstrap-P3] [INFO] Successfully connected to P2P network | {"peerId":"P3","directoryServer":"http://localhost:9000"}
+[2025-09-24T21:17:00.451Z] [bootstrap-P3] [INFO] Starting periodic registration updates | {"interval":30000}
+[2025-09-24T21:17:30.476Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T21:17:30.477Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T21:17:30.476Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T21:17:30.504Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T21:17:30.505Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T21:18:00.485Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T21:18:00.485Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T21:18:00.486Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T21:18:00.515Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T21:18:00.515Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T21:18:30.488Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T21:18:30.489Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T21:18:30.489Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T21:18:30.514Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T21:18:30.515Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T21:19:00.501Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T21:19:00.502Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T21:19:00.502Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T21:19:00.517Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T21:19:00.517Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T21:19:30.515Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T21:19:30.515Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T21:19:30.516Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T21:19:30.529Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T21:19:30.529Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T21:20:00.527Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T21:20:00.528Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T21:20:00.526Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T21:20:00.549Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T21:20:00.549Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T21:20:30.532Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T21:20:30.533Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T21:20:30.533Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T21:20:30.548Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T21:20:30.548Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T21:21:00.543Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T21:21:00.545Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T21:21:00.544Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T21:21:00.603Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T21:21:00.604Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T21:21:30.537Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T21:21:30.537Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T21:21:30.538Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T21:21:30.560Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T21:21:30.561Z] [bootstrap-P3] [INFO] Registration updated successfully
+[2025-09-24T21:22:00.548Z] [bootstrap-P3] [DEBUG] Current files retrieved | {"fileCount":2,"files":["sample2.txt","sample3.txt"]}
+[2025-09-24T21:22:00.549Z] [bootstrap-P3] [INFO] Updating registration | {"peerId":"P3","fileCount":2}
+[2025-09-24T21:22:00.549Z] [bootstrap-P3] [DEBUG] Making POST request to http://localhost:9000/register | {"data":{"peer":"P3","files":["sample2.txt","sample3.txt"],"grpc_port":9006,"rest_url":"http://localhost:9005"},"headers":{}}
+[2025-09-24T21:22:00.570Z] [bootstrap-P3] [DEBUG] Request successful | {"status":200,"data":{"success":true,"message":"Peer registered successfully"}}
+[2025-09-24T21:22:00.571Z] [bootstrap-P3] [INFO] Registration updated successfully

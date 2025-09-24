@@ -1,0 +1,10 @@
+{
+  "peerId": "P3",
+  "ip": "0.0.0.0",
+  "restPort": 9005,
+  "grpcPort": 9006,
+  "sharedDirectory": "./shared-files/peer3",
+  "friendPrimary": "http://localhost:9001",
+  "friendBackup": "http://localhost:9003",
+  "directoryServer": "http://localhost:9000"
+}

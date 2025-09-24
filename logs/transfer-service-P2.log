@@ -1,0 +1,18 @@
+[2025-09-24T01:01:15.725Z] [transfer-service-P2] [ERROR] Error fetching peers from directory server | {"error":"Cannot read properties of undefined (reading 'startsWith')"}
+[2025-09-24T01:01:15.725Z] [transfer-service-P2] [INFO] Starting file download | {"filename":"sample2.txt"}
+[2025-09-24T01:01:15.728Z] [transfer-service-P2] [ERROR] File download failed | {"filename":"sample2.txt","error":"File sample2.txt not found in any peer"}
+[2025-09-24T02:31:11.887Z] [transfer-service-P2] [ERROR] Error fetching peers from directory server | {"error":"Cannot read properties of undefined (reading 'startsWith')"}
+[2025-09-24T02:31:11.888Z] [transfer-service-P2] [INFO] Starting file download | {"filename":"sample3.txt"}
+[2025-09-24T02:31:11.889Z] [transfer-service-P2] [ERROR] File download failed | {"filename":"sample3.txt","error":"File sample3.txt not found in any peer"}
+[2025-09-24T03:11:39.902Z] [transfer-service-P2] [INFO] Starting file download | {"filename":"sample3.txt"}
+[2025-09-24T03:11:39.905Z] [transfer-service-P2] [INFO] Trying remote peer for file | {"peer":"http://localhost:9005"}
+[2025-09-24T03:11:39.919Z] [transfer-service-P2] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9005","filename":"sample3.txt"}
+[2025-09-24T03:11:39.919Z] [transfer-service-P2] [ERROR] File download failed | {"filename":"sample3.txt","error":"File sample3.txt not found in any peer"}
+[2025-09-24T03:48:35.523Z] [transfer-service-P2] [INFO] Starting file download | {"filename":"sample3.txt"}
+[2025-09-24T03:48:35.525Z] [transfer-service-P2] [INFO] Trying remote peer for file | {"peer":"http://localhost:9005"}
+[2025-09-24T03:48:35.536Z] [transfer-service-P2] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9005","filename":"sample3.txt"}
+[2025-09-24T03:48:35.537Z] [transfer-service-P2] [ERROR] File download failed | {"filename":"sample3.txt","error":"File sample3.txt not found in any peer"}
+[2025-09-24T12:40:47.356Z] [transfer-service-P2] [INFO] Starting file download | {"filename":"sample1.txt"}
+[2025-09-24T12:40:47.359Z] [transfer-service-P2] [INFO] Trying remote peer for file | {"peer":"http://localhost:9001"}
+[2025-09-24T12:40:47.374Z] [transfer-service-P2] [INFO] Downloaded file from remote peer | {"peer":"http://localhost:9001","filename":"sample1.txt"}
+[2025-09-24T12:40:47.375Z] [transfer-service-P2] [ERROR] File download failed | {"filename":"sample1.txt","error":"File sample1.txt not found in any peer"}

@@ -1,0 +1,5 @@
+[2025-09-24T11:32:31.046Z] [p2p-client-P3] [INFO] P2P client initialized | {"peerId":"P3","directoryServer":"http://localhost:9000"}
+[2025-09-24T11:43:12.207Z] [p2p-client-P3] [INFO] P2P client initialized | {"peerId":"P3","directoryServer":"http://localhost:9000"}
+[2025-09-24T12:16:27.470Z] [p2p-client-P3] [INFO] P2P client initialized | {"peerId":"P3","directoryServer":"http://localhost:9000"}
+[2025-09-24T12:22:55.530Z] [p2p-client-P3] [INFO] P2P client initialized | {"peerId":"P3","directoryServer":"http://localhost:9000"}
+[2025-09-24T12:25:57.404Z] [p2p-client-P3] [INFO] P2P client initialized | {"peerId":"P3","directoryServer":"http://localhost:9000"}
